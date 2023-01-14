@@ -2,23 +2,23 @@
 
 RevComEngine Core is the free and open source RPG Maker plugin. It has the base ability to allow developers to create visual interfaces, interactive elements like inputs and buttons, and event driven functionality. It's features include:
 
-Interfaces can be created, customized, and managed from a central point
-Interfaces can contain graphical elements like text, images, or bars, interactive elements like buttons or input boxes, and lists of elements
-User input mapping including alphanumeric keys, space bar, back button, enter button, tab bar, and shift bar
-Timer and scene change events that can call functions
-Mouse position tracking and mouse button interaction checking capability
-Buttons can respond to mouse interactions including mouse over, mouse out, and mouse click which can be set to call functions
-Inputs can be given focus or blurred and set to send inputted text to a function
-Can set mouse representation image
-Interfaces can follow game players or characters
-Inputs can be restricted to allow alphanumeric characters, letters, or numbers, and set to allow spaces in text
-Bars can use numerical or time based values
-Can store user settings and save them locally
-Can log to local files
-Download files that have been registered with the server by latest version or sets of files by game version. This includes:
-Audio files: BGM, BGS, ME, and SE
-Graphics files: Animations, Battlebacks1, Battlebacks2, Battlers, Characters, Faces, Parallaxes, Pictures, System, Tilesets, Titles1, and Titles2
-Data scripts
+* Interfaces can be created, customized, and managed from a central point
+* Interfaces can contain graphical elements like text, images, or bars, interactive elements like buttons or input boxes, and lists of elements
+* User input mapping including alphanumeric keys, space bar, back button, enter button, tab bar, and shift bar
+* Timer and scene change events that can call functions
+* Mouse position tracking and mouse button interaction checking capability
+* Buttons can respond to mouse interactions including mouse over, mouse out, and mouse click which can be set to call functions
+* Inputs can be given focus or blurred and set to send inputted text to a function
+* Can set mouse representation image
+* Interfaces can follow game players or characters
+* Inputs can be restricted to allow alphanumeric characters, letters, or numbers, and set to allow spaces in text
+* Bars can use numerical or time based values
+* Can store user settings and save them locally
+* Can log to local files
+* Download files that have been registered with the server by latest version or sets of files by game version. This includes:
+* Audio files: BGM, BGS, ME, and SE
+* Graphics files: Animations, Battlebacks1, Battlebacks2, Battlers, Characters, Faces, Parallaxes, Pictures, System, Tilesets, Titles1, and Titles2
+* Data scripts
 
 ## 2.0 Major Release
 
