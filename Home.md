@@ -78,7 +78,6 @@ RevComEngine Core is a free and open source plugin for RPG Maker VX Ace that pro
 
 			RevComEngine_Core.InterfaceAdd("dialogbox", 100, 100, 200, 150) 
 
-
 			RevComEngine_Core.InterfaceTextAdd("dialogbox", "exampletext", "This is added text", 10, 20) 
 
 			RevComEngine_Core.SetImage("newimage", 
@@ -137,11 +136,7 @@ RevComEngine Core is a free and open source plugin for RPG Maker VX Ace that pro
 
 			interface.SetWindowFrame(backgroundimage)
                                      
-			RevComEngine_Core.InterfaceTextAdd("dialogbox", 
-                                    "exampletext", 
-                                    "This is added text", 
-                                     10, 
-                                     20) 
+			RevComEngine_Core.InterfaceTextAdd("dialogbox", "exampletext", "This is added text", 10, 20) 
 
 		- Function Definition:
 
@@ -159,11 +154,7 @@ RevComEngine Core is a free and open source plugin for RPG Maker VX Ace that pro
 
 			interface.SetWindowFrame()
 
-			RevComEngine_Core.InterfaceTextAdd("dialogbox", 
-"exampletext", 
-                                    "This is added text", 
-                                     10, 
-                                     20) 
+			RevComEngine_Core.InterfaceTextAdd("dialogbox", "exampletext", "This is added text", 10, 20) 
 
 			RevComEngine_Core.SetImage("newimage", 
                             "IconSet.png", 
@@ -194,10 +185,7 @@ RevComEngine Core is a free and open source plugin for RPG Maker VX Ace that pro
   
   				RevComEngine_Core.InterfaceAdd("dialogbox", 100, 100, 200, 75)                  
 
-  				RevComEngine_Core.InterfaceTextAdd("dialogbox", "exampletext", 
-                                    "This is added text", 
-                                     10, 
-                                     20) 
+  				RevComEngine_Core.InterfaceTextAdd("dialogbox", "exampletext", "This is added text", 10, 20) 
   
   				RevComEngine_Core.InterfaceGet("dialogbox").SetFollower($game_player, 15, -100)
 			end
@@ -667,17 +655,9 @@ RevComEngine Core is a free and open source plugin for RPG Maker VX Ace that pro
 		- Code:
 			RevComEngine_Core.Initialize()
 
-			RevComEngine_Core.InterfaceAdd("dialogbox", 
-100, 
-100, 
-200, 
-150) 
+			RevComEngine_Core.InterfaceAdd("dialogbox", 100, 100, 200, 150) 
 
-			RevComEngine_Core.InterfaceTextAdd("dialogbox", 
-"exampletext", 
-"This is added text",  
-10,               
-20) 
+			RevComEngine_Core.InterfaceTextAdd("dialogbox", "exampletext", "This is added text", 10, 20) 
 
 			RevComEngine_Core.InputMapKeyToFunc("k", self, "UpdateText", "K was pressed")
 			RevComEngine_Core.InputMapKeyToFunc("a", self, "UpdateText", "A was pressed")
@@ -686,9 +666,7 @@ RevComEngine Core is a free and open source plugin for RPG Maker VX Ace that pro
       
       			def self.UpdateText(text)
         
-        				RevComEngine_Core.InterfaceTextSet("dialogbox", 
-                                      "exampletext", 
-                                      text)
+        				RevComEngine_Core.InterfaceTextSet("dialogbox", "exampletext", text)
       			end
 
 		- Function Definition:
